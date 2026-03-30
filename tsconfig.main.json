@@ -1,0 +1,22 @@
+/*
+    TS config for Electron
+    Needs noEmit false, because the run time asks for main.js.
+*/
+
+{
+    "extends":"./tsconfig.base.json",
+    "compilerOptions": {
+        "composite": true,
+        "target": "ES2020",
+        "module": "Node16",
+        "moduleResolution": "node16",
+        "esModuleInterop": true,
+        "rootDir": "./main",
+        "outDir": "./dist/main",
+        "types": ["node"],
+        "lib": ["ES2020"],
+        "noEmit": false
+    },
+    "include": ["main/**/*"]
+}
+

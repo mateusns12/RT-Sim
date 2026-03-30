@@ -1,0 +1,16 @@
+// React TS config
+
+{
+    "extends":"./tsconfig.base.json",
+    "compilerOptions": {
+        "target": "ESNext",
+        "module": "ESNext",
+        "moduleResolution": "bundler",
+        "jsx": "react-jsx",
+        "lib": ["ESNext", "DOM","DOM.Iterable"],
+        "allowImportingTsExtensions": true,
+        "noEmit": true,
+        "verbatimModuleSyntax": true
+    },
+    "include": ["renderer/src/**/*"]
+}

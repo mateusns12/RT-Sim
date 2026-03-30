@@ -1,0 +1,11 @@
+// Main TS config
+
+{
+    "files":[],
+    "references": [
+      { "path" : "tsconfig.main.json"},
+      { "path" : "tsconfig.renderer.json"},
+      { "path" : "tsconfig.node.json"},
+      { "path" : "tsconfig.preload.json"}
+    ] 
+}

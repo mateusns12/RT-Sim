@@ -1,0 +1,19 @@
+// Common TS definitions
+
+{
+    "compilerOptions": {
+        "strict": true,
+        "allowJs": false,
+        "skipLibCheck": true,
+        "noFallthroughCasesInSwitch": true,
+        "moduleDetection":"force",
+        "noUncheckedIndexedAccess": true,
+        "noUnusedLocals": true,
+        "noUnusedParameters": true,
+        "noImplicitOverride": true,
+        "noImplicitReturns": true,
+        "allowUnreachableCode": false,
+        "noImplicitAny": true,
+        "exactOptionalPropertyTypes": true,
+    }
+}
