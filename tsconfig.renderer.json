@@ -10,7 +10,10 @@
         "lib": ["ESNext", "DOM","DOM.Iterable"],
         "allowImportingTsExtensions": true,
         "noEmit": true,
-        "verbatimModuleSyntax": true
+        "verbatimModuleSyntax": true,
+        "paths": {
+          "@/*": ["./src/*"]
+        }
     },
     "include": ["renderer/src/**/*"]
 }
