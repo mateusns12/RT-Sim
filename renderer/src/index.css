@@ -1,0 +1,34 @@
+/* src/index.css */
+@import "tailwindcss";
+
+@theme {
+  /* Definindo os Keyframes */
+  @keyframes bg-shine {
+    from { background-position: 0 0; }
+    to { background-position: -200% 0; }
+  }
+
+  @keyframes gradient-x {
+    0%, 100% { background-size: 200% 200%; background-position: left center; }
+    50% { background-size: 200% 200%; background-position: right center; }
+  }
+
+  /* Criando as classes de animação */
+  --animate-bg-shine: bg-shine 1.5s linear infinite;
+  --animate-gradient-x: gradient-x 3s ease infinite;
+}
+
+@layer utilities {
+  .teste-animacao {
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    animation: bounce-custom 1s infinite alternate;
+  }
+
+  @keyframes bounce-custom {
+    from { transform: translateY(0); }
+    to { transform: translateY(20px); }
+  }
+}
+

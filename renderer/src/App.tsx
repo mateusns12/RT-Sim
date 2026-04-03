@@ -1,17 +1,12 @@
-import { useEffect, useState } from "react";
+import Sidebar from "./components/Sidebar";
+import Arena from "./components/Arena"
 
 function App() {
-  const [msg, setMsg] = useState("");
-
-  useEffect(() => {
-    window.api.ping().then(setMsg);
-  }, []);
-
   return (
-    <div>
-  <h1>{msg}</h1> 
-  <h1>{"Hello"}</h1>
-  </div>
+  	<div className="flex flex-h bg-[#181818] overflow-hidden w-full h-full">
+		<Sidebar/>
+		<Arena/>
+	</div>
   );
 }
 
